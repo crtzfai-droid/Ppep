@@ -2,7 +2,7 @@ name: Build Nector
 on: [push, workflow_dispatch]
 jobs:
   build:
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v7
       - name: Put files into folders
